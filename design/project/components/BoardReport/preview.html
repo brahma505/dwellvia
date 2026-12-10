@@ -1,0 +1,41 @@
+<!-- @dsCard group="Screens" page height=1720 width=1280 subtitle="Board, desktop: monthly report (J5)" -->
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>BoardReport</title></head>
+<body>
+<header class="dv-header"><a class="dv-wordmark" href="#" aria-label="Dwellvia home"><img class="dv-logo-full" src="/_blob/60373d336e3cbc1afc3e618023919848" alt="Dwellvia" height="32"><img class="dv-logo-mark" src="/_blob/ebc3ce13085a04bcf1a2421536fa4abd" alt="Dwellvia" height="32"></a><span class="dv-header__hoa">Cedar Hollow HOA</span>
+<nav class="dv-nav" aria-label="Main"><a href="#">Overview</a><a href="#">Homes</a><a href="#" aria-current="page">Reports</a><a href="#">Members</a><a href="#">Settings</a></nav>
+<button class="dv-btn dv-btn--compact dv-menu">Menu</button></header>
+<main class="dv-page">
+<div class="dv-report">
+<div class="dv-report__meta"><div><h1 class="dv-h1">January 2027 report</h1><p class="dv-muted" style="margin:4px 0 0">Cedar Hollow HOA, 48 homes. Prepared by Dwellvia on February 1, 2027.</p></div>
+<div class="dv-actions"><a class="dv-btn" href="#">Download PDF</a><a class="dv-btn" href="#">Export ledger (CSV)</a></div></div>
+
+<div class="dv-notice dv-notice--done"><div class="dv-notice__body"><p class="dv-notice__title">The books reconcile</p><p>Every Stripe deposit in January matches the ledger. One item still needs the treasurer: 2 check deposits to confirm.</p></div></div>
+
+<section class="dv-section" aria-labelledby="r-dues"><div class="dv-section__head"><h2 class="dv-h2" id="r-dues">First-quarter dues</h2><span class="dv-muted dv-small">$8,880.00 charged January 1</span></div>
+<div class="dv-bar" role="img" aria-label="$8,140 collected, $185 clearing, $555 still due, of $8,880"><div class="dv-bar__seg dv-bar__seg--paid" style="width:91.7%"></div><div class="dv-bar__seg dv-bar__seg--clearing" style="width:2.1%"></div><div class="dv-bar__seg dv-bar__seg--due" style="flex:1"></div></div>
+<ul class="dv-legend"><li><span class="dv-mark dv-mark--paid">Collected</span><span class="dv-legend__amount">$8,140.00</span><span class="dv-legend__count">44 homes</span></li><li><span class="dv-mark dv-mark--clearing">Clearing</span><span class="dv-legend__amount">$185.00</span><span class="dv-legend__count">1 home, clears by Feb 3</span></li><li><span class="dv-mark dv-mark--due">Still due</span><span class="dv-legend__amount">$555.00</span><span class="dv-legend__count">3 homes</span></li></ul>
+</section>
+
+<section class="dv-section" aria-labelledby="r-late"><div class="dv-section__head"><h2 class="dv-h2" id="r-late">Homes behind</h2><span class="dv-muted dv-small">$790.00 owed in total, including earlier quarters and late fees</span></div>
+<table class="dv-table dv-table--responsive"><thead><tr><th>Lot</th><th>Owner</th><th class="dv-r">Owes</th><th>Unpaid since</th><th>Status</th></tr></thead><tbody><tr><td>22</td><td>J. Lindqvist</td><td class="dv-r">$395.00</td><td>Oct 1 (4 months)</td><td><span class="dv-mark dv-mark--overdue">Overdue</span><br><span class="dv-muted">Fourth- and first-quarter dues, $25.00 late fee Jan 31</span></td></tr><tr><td>9</td><td>T. Brennan</td><td class="dv-r">$210.00</td><td>Jan 1 (31 days)</td><td><span class="dv-mark dv-mark--overdue">Overdue</span><br><span class="dv-muted">First-quarter dues, $25.00 late fee Jan 31</span></td></tr><tr><td>40</td><td>K. Iverson</td><td class="dv-r">$185.00</td><td>Jan 1 (31 days)</td><td><span class="dv-mark dv-mark--due">Due</span><br><span class="dv-muted">First-quarter dues. No late fee: the notice bounced until Jan 12</span></td></tr></tbody></table>
+<ul class="dv-statement dv-cards-m"><li><span class="dv-statement__date">Lot 22</span><span>J. Lindqvist<br><span class="dv-muted">Since Oct 1 (4 months)</span></span><span class="dv-statement__amt">$395.00</span><span class="dv-mark dv-mark--overdue">Overdue</span></li><li><span class="dv-statement__date">Lot 9</span><span>T. Brennan<br><span class="dv-muted">Since Jan 1 (31 days)</span></span><span class="dv-statement__amt">$210.00</span><span class="dv-mark dv-mark--overdue">Overdue</span></li><li><span class="dv-statement__date">Lot 40</span><span>K. Iverson<br><span class="dv-muted">Since Jan 1 (31 days)</span></span><span class="dv-statement__amt">$185.00</span><span class="dv-mark dv-mark--due">Due</span></li></ul>
+<p class="dv-small dv-muted" style="margin:12px 0 0">Late fees follow the board's policy of March 2025: $25.00 once a payment is 30 days late, after a notice has reached the owner. Dwellvia sends reminders only; any further collection step is the board's decision.</p>
+</section>
+
+<section class="dv-section" aria-labelledby="r-ret"><h2 class="dv-h2" id="r-ret" style="margin-bottom:16px">Returned payments</h2>
+<ul class="dv-statement"><li><span class="dv-statement__date">Jan 6</span><span>Lot 27, bank payment returned: account closed. Owner paid again by card on Jan 9.</span><span class="dv-statement__amt">$185.00</span><span class="dv-mark dv-mark--paid">Paid again</span></li></ul>
+</section>
+
+<section class="dv-section" aria-labelledby="r-rec"><h2 class="dv-h2" id="r-rec" style="margin-bottom:16px">Where the money went</h2>
+<div class="dv-pair">
+<dl class="dv-dl"><div><dt>Paid online, 40 payments</dt><dd>$7,400.00</dd></div><div><dt>Stripe processing fees</dt><dd>−$151.27</dd></div><div class="is-total"><dt>Deposited to the HOA's bank account</dt><dd>$7,248.73</dd></div></dl>
+<dl class="dv-dl"><div><dt>Checks, 4 payments</dt><dd>$740.00</dd></div><div><dt>Deposit confirmed by treasurer</dt><dd>$370.00</dd></div><div class="is-total"><dt>Waiting for confirmation</dt><dd>$370.00</dd></div></dl>
+</div>
+<p class="dv-small dv-muted" style="margin:12px 0 0">The money stays in the HOA's own Stripe and bank accounts; Dwellvia never holds it. Dwellvia's own invoice for January, $192.00 (48 homes at $4.00), is billed separately.</p>
+</section>
+</div>
+</main>
+</body>
+</html>

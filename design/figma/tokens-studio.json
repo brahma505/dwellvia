@@ -1,0 +1,217 @@
+{
+  "dwellvia": {
+    "color": {
+      "paper": {
+        "$type": "color",
+        "$value": "#f3f5f1",
+        "$description": "Page background everywhere. Cool off-white, like sign backing."
+      },
+      "surface": {
+        "$type": "color",
+        "$value": "#ffffff",
+        "$description": "Raised surfaces: statements, tables, inputs, the email body."
+      },
+      "ink": {
+        "$type": "color",
+        "$value": "#1a2620",
+        "$description": "All body text and headings, on paper and surface (14:1+)."
+      },
+      "ink-muted": {
+        "$type": "color",
+        "$value": "#4e5d55",
+        "$description": "Secondary text, table headers, hints, on paper and surface (6.4:1)."
+      },
+      "line": {
+        "$type": "color",
+        "$value": "#c9d2cb",
+        "$description": "Hairlines between rows. Decorative only, never a control border."
+      },
+      "line-strong": {
+        "$type": "color",
+        "$value": "#7a8b81",
+        "$description": "Borders of inputs and secondary buttons (3.6:1 on surface)."
+      },
+      "sign": {
+        "$type": "color",
+        "$value": "#0b6346",
+        "$description": "Street-sign green. The balance plate, primary buttons, the Paid state. White text on it is 7.3:1."
+      },
+      "sign-deep": {
+        "$type": "color",
+        "$value": "#084a35",
+        "$description": "Hover and pressed primary; current-nav text on sign-soft."
+      },
+      "sign-soft": {
+        "$type": "color",
+        "$value": "#ddebe3",
+        "$description": "Current nav item, Credit state fill. Ink text on it."
+      },
+      "on-sign": {
+        "$type": "color",
+        "$value": "#ffffff",
+        "$description": "Text and the inset keyline on sign."
+      },
+      "caution": {
+        "$type": "color",
+        "$value": "#f2b705",
+        "$description": "Warning-sign yellow. Only as the fill of the Clearing hatch, never under text."
+      },
+      "caution-ink": {
+        "$type": "color",
+        "$value": "#6b4e00",
+        "$description": "Clearing text, the hatch stripes and Clearing borders (7:1 on paper, 6.7:1 on caution-soft)."
+      },
+      "caution-soft": {
+        "$type": "color",
+        "$value": "#fbefc4",
+        "$description": "Background of Clearing notices."
+      },
+      "stop": {
+        "$type": "color",
+        "$value": "#b42318",
+        "$description": "Stop-sign red. Problems only: Overdue, Returned, and errors that block the next step. Never decoration, never for a to-do (6.6:1 on surface)."
+      },
+      "stop-soft": {
+        "$type": "color",
+        "$value": "#f8e1de",
+        "$description": "Background of problem notices; stop text on it is 5.2:1."
+      },
+      "focus": {
+        "$type": "color",
+        "$value": "#24529e",
+        "$description": "Keyboard focus ring, 3px, 2px offset. Blue so it never reads as a money state."
+      }
+    },
+    "spacing": {
+      "space-1": {
+        "$type": "dimension",
+        "$value": "4px"
+      },
+      "space-2": {
+        "$type": "dimension",
+        "$value": "8px"
+      },
+      "space-3": {
+        "$type": "dimension",
+        "$value": "12px"
+      },
+      "space-4": {
+        "$type": "dimension",
+        "$value": "16px"
+      },
+      "space-5": {
+        "$type": "dimension",
+        "$value": "24px"
+      },
+      "space-6": {
+        "$type": "dimension",
+        "$value": "32px"
+      },
+      "space-7": {
+        "$type": "dimension",
+        "$value": "48px"
+      },
+      "space-8": {
+        "$type": "dimension",
+        "$value": "64px"
+      }
+    },
+    "radius": {
+      "radius-mark": {
+        "$type": "dimension",
+        "$value": "50%"
+      },
+      "radius-control": {
+        "$type": "dimension",
+        "$value": "6px"
+      },
+      "radius-plate": {
+        "$type": "dimension",
+        "$value": "12px"
+      }
+    },
+    "typography": {
+      "amount-plate": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "Overpass",
+          "fontSize": "56px",
+          "lineHeight": "60px",
+          "fontWeight": "800",
+          "letterSpacing": "-0.01em"
+        },
+        "$description": "The balance on the sign plate. Tabular figures. Once per screen."
+      },
+      "amount": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "Overpass",
+          "fontSize": "28px",
+          "lineHeight": "34px",
+          "fontWeight": "800"
+        },
+        "$description": "Totals in the money bar legend and reports."
+      },
+      "heading-1": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "Overpass",
+          "fontSize": "32px",
+          "lineHeight": "38px",
+          "fontWeight": "700"
+        },
+        "$description": "One per screen: what the screen is about."
+      },
+      "heading-2": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "Overpass",
+          "fontSize": "23px",
+          "lineHeight": "30px",
+          "fontWeight": "700"
+        },
+        "$description": "Sections inside a screen."
+      },
+      "heading-3": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "Overpass",
+          "fontSize": "19px",
+          "lineHeight": "26px",
+          "fontWeight": "700"
+        },
+        "$description": "Small group titles, notice titles."
+      },
+      "body": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "Overpass",
+          "fontSize": "17px",
+          "lineHeight": "26px",
+          "fontWeight": "400"
+        },
+        "$description": "Default text. 17px because many readers are older volunteers on phones."
+      },
+      "body-small": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "Overpass",
+          "fontSize": "15px",
+          "lineHeight": "22px",
+          "fontWeight": "400"
+        },
+        "$description": "Tables, hints, captions. Never smaller."
+      },
+      "label": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "Overpass",
+          "fontSize": "15px",
+          "lineHeight": "22px",
+          "fontWeight": "700"
+        },
+        "$description": "Form labels, table headers. Sentence case, never all caps."
+      }
+    }
+  }
+}

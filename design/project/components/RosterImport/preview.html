@@ -1,0 +1,21 @@
+<!-- @dsCard group="Screens" page height=980 width=1280 subtitle="Treasurer, desktop: onboarding, roster check" -->
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>RosterImport</title></head>
+<body>
+<header class="dv-header"><a class="dv-wordmark" href="#" aria-label="Dwellvia home"><img class="dv-logo-full" src="/_blob/60373d336e3cbc1afc3e618023919848" alt="Dwellvia" height="32"><img class="dv-logo-mark" src="/_blob/ebc3ce13085a04bcf1a2421536fa4abd" alt="Dwellvia" height="32"></a><span class="dv-header__hoa">Cedar Hollow HOA setup</span></header>
+<main class="dv-page" style="max-width:960px">
+<ol class="dv-steps"><li aria-current="step">Roster</li><li>Dues schedule</li><li>Opening balances</li><li>Late-fee policy</li><li>Stripe account</li></ol>
+<h1 class="dv-h1" style="margin-top:32px">Check your roster</h1>
+<p class="dv-muted" style="margin:8px 0 24px">cedar-hollow-roster.csv: 48 rows read. Nothing is saved until you choose Save.</p>
+<div class="dv-notice dv-notice--problem"><div class="dv-notice__body"><p class="dv-notice__title">3 rows need fixing</p><p>Fix them in your spreadsheet and upload it again, or save the 45 good rows now and add the other 3 homes later.</p></div></div>
+<table class="dv-table" style="margin-top:24px"><thead><tr><th>Row</th><th>Lot</th><th>Owner</th><th>Email</th><th>What to fix</th></tr></thead><tbody>
+<tr class="is-flagged"><td>12</td><td>18</td><td>K. Iverson</td><td class="dv-muted">empty</td><td>Add an email address. Notices can't reach this home without one.</td></tr>
+<tr class="is-flagged"><td>27</td><td>31</td><td>A. Moreau</td><td>amoreau@example.com</td><td>Lot 31 is also on row 26. Keep one row per lot.</td></tr>
+<tr class="is-flagged"><td>40</td><td>44</td><td>D. Castillo</td><td>dcastillo@example.com</td><td>Opening balance "1,2O0" has a letter O. Use digits only, like 1200.</td></tr>
+<tr><td>Others</td><td colspan="4" class="dv-muted">45 other rows are ready.</td></tr>
+</tbody></table>
+<div class="dv-row" style="margin-top:32px"><a class="dv-btn dv-btn--primary" href="#">Upload fixed file</a><a class="dv-btn" href="#">Save 45 homes, skip 3</a></div>
+</main>
+</body>
+</html>

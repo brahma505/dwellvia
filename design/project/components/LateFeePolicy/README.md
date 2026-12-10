@@ -1,0 +1,3 @@
+# LateFeePolicy
+
+PRD F1 / LATE-1: the board's written policy, turned into the few rules Dwellvia applies. The policy document itself is required; with none on file late fees are off, and the page says so in its first line. The preview shows the exact statement line an owner would see, and the notice wording is the policy's own words. "Turn late fees off" is a plain secondary action. The state-limits note reflects LEGAL-1: Dwellvia applies the policy, it doesn't judge it.

@@ -1,0 +1,178 @@
+/* Dwellvia components. Uses only tokens from tokens.json (compiled to tokens.css). Prefix: dv- */
+@import url('https://fonts.googleapis.com/css2?family=Overpass:wght@400;600;700;800&display=swap');
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0;font-family:var(--font-sans);font-size:17px;line-height:26px;color:var(--ink);background:var(--paper);-webkit-font-smoothing:antialiased}
+.dv-num,.dv-r{font-variant-numeric:tabular-nums lining-nums}
+:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+.dv-h1{font-size:32px;line-height:38px;font-weight:700;margin:0;letter-spacing:-0.01em}
+.dv-h2{font-size:23px;line-height:30px;font-weight:700;margin:0}
+.dv-h3{font-size:19px;line-height:26px;font-weight:700;margin:0}
+.dv-small{font-size:15px;line-height:22px}
+.dv-muted{color:var(--ink-muted)}
+.dv-link{color:var(--sign);font-weight:600;text-decoration:underline;text-underline-offset:3px}
+.dv-stack>*+*{margin-top:var(--space-4)}
+.dv-row{display:flex;flex-wrap:wrap;gap:var(--space-3);align-items:center}
+.dv-demo{padding:var(--space-5)}
+
+/* Button */
+.dv-btn{display:inline-flex;align-items:center;justify-content:center;gap:var(--space-2);min-height:48px;padding:0 var(--space-5);border-radius:var(--radius-control);border:1.5px solid var(--line-strong);background:var(--surface);color:var(--ink);font:inherit;font-size:17px;font-weight:700;line-height:1;cursor:pointer;text-decoration:none;transition:background .12s,border-color .12s}
+.dv-btn:hover{border-color:var(--ink)}
+.dv-btn--primary{background:var(--sign);border-color:var(--sign);color:var(--on-sign)}
+.dv-btn--primary:hover{background:var(--sign-deep);border-color:var(--sign-deep)}
+.dv-btn--quiet{background:transparent;border-color:transparent;color:var(--sign);text-decoration:underline;text-underline-offset:3px;padding:0 var(--space-2)}
+.dv-btn--quiet:hover{border-color:transparent;color:var(--sign-deep)}
+.dv-btn--danger{color:var(--stop);border-color:var(--stop)}
+.dv-btn--danger:hover{background:var(--stop-soft);border-color:var(--stop)}
+.dv-btn--compact{min-height:36px;padding:0 var(--space-3);font-size:15px}
+.dv-btn--block{display:flex;width:100%}
+.dv-btn:disabled{background:var(--paper);border-color:var(--line);color:var(--ink-muted);cursor:not-allowed}
+
+/* Sign plate: the balance, styled as a street-name sign */
+.dv-plate{background:var(--sign);color:var(--on-sign);border-radius:var(--radius-plate);padding:6px}
+.dv-plate__inner{border:2px solid var(--on-sign);border-radius:calc(var(--radius-plate) - 4px);padding:var(--space-4) var(--space-5) var(--space-5);overflow:hidden}
+.dv-plate__label{margin:0;font-size:17px;line-height:26px;font-weight:600}
+.dv-plate__amount{margin:var(--space-1) 0 var(--space-2);font-size:56px;line-height:60px;font-weight:800;letter-spacing:-0.01em;font-variant-numeric:tabular-nums lining-nums}
+.dv-plate__meta{margin:0;font-size:17px;line-height:26px}
+.dv-plate__band{margin:var(--space-4) calc(-1 * var(--space-5)) calc(-1 * var(--space-5));padding:var(--space-2) var(--space-5);background:var(--caution-soft);color:var(--caution-ink);font-size:15px;line-height:22px;font-weight:700;display:flex;gap:var(--space-2);align-items:center;border-top:2px solid var(--on-sign)}
+@media (max-width:420px){.dv-plate__amount{font-size:48px;line-height:52px}}
+
+/* Hatch: the Clearing pattern (money in transit) */
+.dv-hatch{background:repeating-linear-gradient(135deg,var(--caution-ink) 0 2px,var(--caution) 2px 7px)}
+
+/* Status mark: shape + word, never colour alone */
+.dv-mark{display:inline-flex;align-items:center;gap:var(--space-2);font-size:15px;line-height:22px;font-weight:700;white-space:nowrap;color:var(--ink)}
+.dv-mark::before{content:"";flex:none;width:14px;height:14px;border-radius:var(--radius-mark)}
+.dv-mark--paid::before{background:var(--sign)}
+.dv-mark--clearing{color:var(--caution-ink)}
+.dv-mark--clearing::before{background:repeating-linear-gradient(135deg,var(--caution-ink) 0 2px,var(--caution) 2px 5px);box-shadow:inset 0 0 0 1.5px var(--caution-ink)}
+.dv-mark--due{color:var(--ink-muted)}
+.dv-mark--due::before{box-shadow:inset 0 0 0 2px var(--ink-muted)}
+.dv-mark--overdue{color:var(--stop)}
+.dv-mark--overdue::before{box-shadow:inset 0 0 0 3.5px var(--stop)}
+.dv-mark--returned{color:var(--stop)}
+.dv-mark--returned::before{background:linear-gradient(135deg,transparent 42%,var(--surface) 42% 58%,transparent 58%),var(--stop)}
+.dv-mark--credit{color:var(--sign-deep)}
+.dv-mark--credit::before{background:var(--sign-soft);box-shadow:inset 0 0 0 2px var(--sign)}
+
+/* Money bar: one dues cycle, by state */
+.dv-bar{display:flex;height:32px;border:1.5px solid var(--ink);border-radius:var(--radius-control);overflow:hidden;background:var(--surface)}
+.dv-bar__seg{height:100%}
+.dv-bar__seg+.dv-bar__seg{border-left:1.5px solid var(--ink)}
+.dv-bar__seg--paid{background:var(--sign)}
+.dv-bar__seg--clearing{background:repeating-linear-gradient(135deg,var(--caution-ink) 0 2px,var(--caution) 2px 7px)}
+.dv-bar__seg--due{background:var(--surface)}
+.dv-legend{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:var(--space-5);margin:var(--space-4) 0 0;padding:0;list-style:none}
+.dv-legend__amount{display:block;font-size:28px;line-height:34px;font-weight:800;margin-top:var(--space-1);font-variant-numeric:tabular-nums lining-nums}
+.dv-legend__count{display:block;font-size:15px;line-height:22px;color:var(--ink-muted)}
+@media (max-width:600px){.dv-legend{grid-template-columns:1fr;gap:var(--space-3)}.dv-legend li{display:grid;grid-template-columns:1fr auto;align-items:baseline;column-gap:var(--space-3)}.dv-legend__amount{font-size:23px;line-height:30px;margin:0;text-align:right}.dv-legend__count{grid-column:1}}
+
+/* Notice */
+.dv-notice{display:grid;grid-template-columns:14px 1fr;gap:var(--space-3);padding:var(--space-4);border:1.5px solid var(--line-strong);border-radius:var(--radius-control);background:var(--surface)}
+.dv-notice::before{content:"";width:12px;height:12px;margin:7px 1px 0;border-radius:var(--radius-mark);background:var(--ink-muted)}
+.dv-notice__title{margin:0;font-weight:700}
+.dv-notice p{margin:0}
+.dv-notice__body>*+*{margin-top:var(--space-1)}
+.dv-notice--clearing{background:var(--caution-soft);border-color:var(--caution-ink)}
+.dv-notice--clearing::before{width:14px;height:14px;margin:6px 0 0;background:repeating-linear-gradient(135deg,var(--caution-ink) 0 2px,var(--caution) 2px 5px);box-shadow:inset 0 0 0 1.5px var(--caution-ink)}
+.dv-notice--problem{background:var(--stop-soft);border-color:var(--stop)}
+.dv-notice--problem::before{background:var(--stop)}
+.dv-notice--done::before{background:var(--sign)}
+
+/* Field */
+.dv-field{display:grid;gap:var(--space-1)}
+.dv-label{font-size:15px;line-height:22px;font-weight:700}
+.dv-hint{font-size:15px;line-height:22px;color:var(--ink-muted);margin:0}
+.dv-input{width:100%;min-height:48px;padding:0 var(--space-3);border:1.5px solid var(--line-strong);border-radius:var(--radius-control);background:var(--surface);color:var(--ink);font:inherit}
+.dv-input:hover{border-color:var(--ink)}
+.dv-field--error .dv-input{border:2px solid var(--stop)}
+.dv-error{margin:0;color:var(--stop);font-size:15px;line-height:22px;font-weight:700}
+.dv-money-input{position:relative}
+.dv-money-input span{position:absolute;left:var(--space-3);top:50%;transform:translateY(-50%);color:var(--ink-muted)}
+.dv-money-input .dv-input{padding-left:28px;font-variant-numeric:tabular-nums}
+.dv-drop{display:grid;place-items:center;gap:var(--space-2);padding:var(--space-6) var(--space-4);border:2px dashed var(--line-strong);border-radius:var(--radius-control);background:var(--surface);text-align:center}
+
+/* Table and statement */
+.dv-table{width:100%;border-collapse:collapse;font-size:15px;line-height:22px;background:var(--surface)}
+.dv-table th{padding:var(--space-2) var(--space-3);text-align:left;font-weight:700;color:var(--ink-muted);border-bottom:1.5px solid var(--ink);white-space:nowrap}
+.dv-table td{padding:var(--space-3);border-bottom:1px solid var(--line);vertical-align:top}
+.dv-table .dv-r{text-align:right}
+.dv-table tr.is-flagged td{background:var(--stop-soft)}
+.dv-table--dense td{padding:var(--space-2) var(--space-3)}
+.dv-statement{margin:0;padding:0;list-style:none;background:var(--surface);border:1.5px solid var(--line);border-radius:var(--radius-control)}
+.dv-statement li{display:grid;grid-template-columns:64px 1fr auto;gap:var(--space-1) var(--space-3);padding:var(--space-3) var(--space-4);border-bottom:1px solid var(--line);font-size:15px;line-height:22px}
+.dv-statement li:last-child{border-bottom:0}
+.dv-statement__date{color:var(--ink-muted)}
+.dv-statement__amt{font-weight:700;text-align:right;font-variant-numeric:tabular-nums lining-nums}
+.dv-statement .dv-mark{grid-column:2}
+
+/* Steps: onboarding is a real sequence, so it is numbered */
+.dv-steps{display:flex;gap:var(--space-2);margin:0;padding:0;list-style:none;counter-reset:step}
+.dv-steps li{flex:1;counter-increment:step;padding-top:var(--space-2);border-top:4px solid var(--line);font-size:15px;line-height:22px;color:var(--ink-muted)}
+.dv-steps li::before{content:counter(step) ". ";font-weight:700}
+.dv-steps li.is-done{border-top-color:var(--sign);color:var(--ink)}
+.dv-steps li[aria-current="step"]{border-top-color:var(--sign);color:var(--ink);font-weight:700}
+@media (max-width:600px){.dv-steps li{font-size:0;line-height:0}.dv-steps li::before{font-size:15px;line-height:22px}.dv-steps li[aria-current="step"]{font-size:15px;line-height:22px;flex:3}}
+
+/* App header */
+.dv-header{display:flex;align-items:center;gap:var(--space-4);min-height:64px;padding:0 var(--space-6);background:var(--surface);border-bottom:1.5px solid var(--line)}
+.dv-wordmark{display:inline-flex;align-items:center;font-weight:800;font-size:19px;letter-spacing:-0.01em;color:var(--sign);text-decoration:none}
+.dv-wordmark img{display:block}
+.dv-logo-mark{display:none!important}
+.dv-header__hoa{font-weight:700;padding-left:var(--space-4);border-left:1.5px solid var(--line)}
+.dv-nav{display:flex;gap:var(--space-1);margin-left:auto}
+.dv-nav a{padding:var(--space-2) var(--space-3);border-radius:var(--radius-control);color:var(--ink);text-decoration:none;font-size:15px;line-height:22px;font-weight:600}
+.dv-nav a:hover{background:var(--paper)}
+.dv-nav a[aria-current="page"]{background:var(--sign-soft);color:var(--sign-deep);font-weight:700}
+.dv-menu{display:none;margin-left:auto}
+@media (max-width:720px){.dv-logo-full{display:none!important}.dv-logo-mark{display:block!important}.dv-header{padding:0 var(--space-4)}.dv-nav{display:none}.dv-menu{display:inline-flex}.dv-header__hoa{font-size:15px}}
+
+/* Layout */
+.dv-page{max-width:1200px;margin:0 auto;padding:var(--space-6)}
+.dv-section{margin-top:var(--space-7)}
+.dv-section__head{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:var(--space-2);margin-bottom:var(--space-4)}
+.dv-split{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr);gap:var(--space-6);align-items:start}
+.dv-narrow{max-width:440px;margin:0 auto;padding:var(--space-5) var(--space-4) var(--space-7)}
+.dv-owner-top{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:var(--space-4);font-size:15px;line-height:22px}
+.dv-footnote{margin-top:var(--space-6);padding-top:var(--space-4);border-top:1px solid var(--line);font-size:15px;line-height:22px;color:var(--ink-muted)}
+.dv-empty{padding:var(--space-8) var(--space-5);text-align:center;border:1.5px solid var(--line);border-radius:var(--radius-control);background:var(--surface)}
+.dv-empty>*+*{margin-top:var(--space-2)}
+.dv-empty .dv-btn{margin-top:var(--space-4)}
+.dv-cards-m{display:none}
+@media (max-width:720px){.dv-page{padding:var(--space-4)}.dv-section{margin-top:var(--space-6)}.dv-split{grid-template-columns:1fr;gap:var(--space-5)}.dv-table--responsive{display:none}.dv-cards-m{display:block}.dv-h1{font-size:27px;line-height:32px}}
+
+/* Key/value rows: reconciliation, summaries. Figures right-aligned, a ruled total */
+.dv-dl{margin:0;background:var(--surface);border:1.5px solid var(--line);border-radius:var(--radius-control)}
+.dv-dl>div{display:flex;justify-content:space-between;gap:var(--space-4);padding:var(--space-2) var(--space-4);border-bottom:1px solid var(--line);font-size:15px;line-height:22px}
+.dv-dl>div:last-child{border-bottom:0}
+.dv-dl dt{color:var(--ink)}
+.dv-dl dd{margin:0;font-weight:700;font-variant-numeric:tabular-nums lining-nums;text-align:right;white-space:nowrap}
+.dv-dl .is-total{border-top:1.5px solid var(--ink);font-weight:700}
+
+/* Choices: native radios and checkboxes in sign green, 48px rows */
+.dv-choices{display:grid;gap:var(--space-2);margin:0;padding:0;border:0}
+.dv-choice{display:grid;grid-template-columns:24px 1fr;gap:var(--space-3);align-items:start;min-height:48px;padding:var(--space-3) var(--space-4);border:1.5px solid var(--line-strong);border-radius:var(--radius-control);background:var(--surface);cursor:pointer}
+.dv-choice input{width:20px;height:20px;margin:2px 0 0;accent-color:var(--sign)}
+.dv-choice:has(input:checked){border-color:var(--sign);box-shadow:inset 0 0 0 1px var(--sign)}
+.dv-choice__title{font-weight:700;display:block}
+.dv-choice__hint{display:block;font-size:15px;line-height:22px;color:var(--ink-muted)}
+
+/* Checklist: what a handover moves. Done = solid dot, to do = ring (StatusMark shapes) */
+.dv-checklist{margin:0;padding:0;list-style:none;background:var(--surface);border:1.5px solid var(--line);border-radius:var(--radius-control)}
+.dv-checklist li{display:grid;grid-template-columns:14px 1fr auto;gap:var(--space-3);align-items:start;padding:var(--space-3) var(--space-4);border-bottom:1px solid var(--line);font-size:15px;line-height:22px}
+.dv-checklist li:last-child{border-bottom:0}
+.dv-checklist li::before{content:"";width:14px;height:14px;margin-top:4px;border-radius:var(--radius-mark);background:var(--sign)}
+.dv-checklist li.is-todo::before{background:none;box-shadow:inset 0 0 0 2px var(--ink-muted)}
+.dv-checklist strong{display:block}
+.dv-table .dv-btn--compact{white-space:nowrap}
+@media (max-width:600px){.dv-checklist li{grid-template-columns:14px 1fr}.dv-checklist li>:last-child{grid-column:2}}
+
+/* Report: one page, prints cleanly */
+.dv-report{max-width:880px;margin:0 auto}
+.dv-report__meta{display:flex;flex-wrap:wrap;justify-content:space-between;gap:var(--space-2) var(--space-4);margin-bottom:var(--space-5)}
+.dv-actions{display:flex;flex-wrap:wrap;gap:var(--space-3)}
+@media print{.dv-header,.dv-actions,.dv-noprint{display:none!important}body{background:#fff}.dv-page{padding:0}.dv-section{margin-top:var(--space-5);break-inside:avoid}}
+.dv-pair{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:var(--space-4)}
+.dv-stack>.dv-choices{margin-top:var(--space-2)}
+@media (max-width:720px){.dv-pair{grid-template-columns:1fr}}
+@media (max-width:600px){.dv-actions .dv-btn{flex:1 1 100%}}

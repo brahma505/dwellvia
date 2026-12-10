@@ -1,0 +1,32 @@
+<!-- @dsCard group="Screens" page height=1180 width=1280 subtitle="Treasurer, desktop: settings, late-fee policy (LATE-1)" -->
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>LateFeePolicy</title></head>
+<body>
+<header class="dv-header"><a class="dv-wordmark" href="#" aria-label="Dwellvia home"><img class="dv-logo-full" src="/_blob/60373d336e3cbc1afc3e618023919848" alt="Dwellvia" height="32"><img class="dv-logo-mark" src="/_blob/ebc3ce13085a04bcf1a2421536fa4abd" alt="Dwellvia" height="32"></a><span class="dv-header__hoa">Cedar Hollow HOA</span>
+<nav class="dv-nav" aria-label="Main"><a href="#">Overview</a><a href="#">Homes</a><a href="#">Reports</a><a href="#">Members</a><a href="#" aria-current="page">Settings</a></nav>
+<button class="dv-btn dv-btn--compact dv-menu">Menu</button></header>
+<main class="dv-page" style="max-width:960px">
+<h1 class="dv-h1">Late-fee policy</h1>
+<p class="dv-muted" style="margin:8px 0 24px">Dwellvia charges late fees only exactly as your board's written policy says. With no policy on file, it charges none.</p>
+<div class="dv-split">
+<form class="dv-stack" onsubmit="return false">
+<div class="dv-field"><span class="dv-label">The board's written policy</span><div class="dv-drop" style="padding:20px 16px"><strong>collection-policy-2025.pdf</strong><span class="dv-hint">Adopted at the March 4, 2025 board meeting</span><a class="dv-link dv-small" href="#">Replace file</a></div></div>
+<div class="dv-field"><label class="dv-label" for="grace">Days late before a fee</label><input class="dv-input" id="grace" value="30" inputmode="numeric" style="max-width:160px"><p class="dv-hint">Counted from the due date.</p></div>
+<fieldset class="dv-choices"><legend class="dv-label" style="margin-bottom:8px">Fee</legend>
+<label class="dv-choice"><input type="radio" name="fee" checked><span><span class="dv-choice__title">A fixed amount</span><span class="dv-choice__hint">$25.00 per late payment</span></span></label>
+<label class="dv-choice"><input type="radio" name="fee"><span><span class="dv-choice__title">A percentage of what's late</span><span class="dv-choice__hint">With an optional cap</span></span></label>
+</fieldset>
+<div class="dv-field"><label class="dv-label" for="amt">Fixed amount</label><div class="dv-money-input" style="max-width:200px"><span>$</span><input class="dv-input" id="amt" value="25.00" inputmode="decimal"></div></div>
+<label class="dv-choice"><input type="checkbox" checked><span><span class="dv-choice__title">Only after a notice has reached the owner</span><span class="dv-choice__hint">No fee while a notice email is bouncing. Your policy says this in section 3.</span></span></label>
+<div class="dv-field"><label class="dv-label" for="wording">Wording on the late notice</label><textarea class="dv-input" id="wording" rows="3" style="padding:12px;min-height:96px">Under the Cedar Hollow HOA collection policy of March 4, 2025, a $25.00 late fee has been added because this payment is more than 30 days late.</textarea><p class="dv-hint">Use the policy's own words.</p></div>
+<div class="dv-actions"><button class="dv-btn dv-btn--primary">Save policy</button><button class="dv-btn">Turn late fees off</button></div>
+</form>
+<aside aria-labelledby="pv"><h2 class="dv-h3" id="pv" style="margin-bottom:12px">What an owner would see</h2>
+<ul class="dv-statement"><li><span class="dv-statement__date">Jan 31</span><span>Late fee (policy of March 4, 2025)</span><span class="dv-statement__amt">$25.00</span></li><li><span class="dv-statement__date">Jan 1</span><span>First-quarter dues</span><span class="dv-statement__amt">$185.00</span></li></ul>
+<div class="dv-notice" style="margin-top:16px"><div class="dv-notice__body"><p class="dv-notice__title">Check state limits</p><p class="dv-small">Some states cap HOA late fees or require extra notice. Dwellvia applies your policy as written; it doesn't give legal advice.</p></div></div>
+</aside>
+</div>
+</main>
+</body>
+</html>

@@ -1,0 +1,3 @@
+# LinkExpired
+
+ARCHITECTURE D6 PAY / HYGIENE-5: what an owner sees when a balance link is past 30 days or revoked. It explains why links expire, then offers one action. The new link goes only to the address on file, and the page never shows that address, so a forwarded old link reveals nothing. Shown here with its confirmation underneath ("Email me a new link" → "New link sent"); in the product the notice replaces the button.
